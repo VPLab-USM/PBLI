@@ -107,7 +107,7 @@ The simulations are synthetic twin experiments: the data are generated from the 
 
 ## Citation
 
-If you use this code or data in your research, please cite the associated paper:
+If you use this code/data in your research, please cite the associated paper:
 
 Quinteros, N. F., Parra, J. A., Severino, L. A., Cortés, J. P., Alzamendi, G. A., Guenther, F. H., & Zañartu, M. (2026). Quantifying parameter uncertainty in a three-parameter model of speech and voice adaptation using early-and late-window pitch-shift responses. The Journal of the Acoustical Society of America, 160(4), 2769-2781. [https://doi.org/10.1121/10.0046803](https://doi.org/10.1121/10.0046803)
 
