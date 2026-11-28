@@ -103,7 +103,7 @@ with `nMC = 1000`.
 The observation noise is Gaussian in cents and is applied multiplicatively to normalized linear-frequency trajectories:
 
 ```matlab
-y_noisy = y_clean * 2^(epsilon_cents/1200)
+y_noisy = y_clean .* 2.^(epsilon_cents/1200);
 ```
 
 ## Full Monte Carlo results
