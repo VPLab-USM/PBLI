@@ -2,7 +2,7 @@
 
 This repository contains MATLAB code and lightweight synthetic data illustrating the Particle-Based Likelihood Inference (PBLI) framework for the SimpleDIVA model.
 
-The original SimpleDIVA implementation uses particle swarm optimization (PSO) to estimate its three parameters by minimizing the RMSE, with 95% confidence intervals obtained by bootstrapping participant trajectories at the group level.
+The original SimpleDIVA implementation (Kearney et al., 2020) uses particle swarm optimization (PSO) to estimate its three parameters by minimizing the RMSE, with 95% confidence intervals obtained by bootstrapping participant trajectories at the group level.
 
 PBLI provides posterior parameter distributions, maximum a posteriori (MAP) estimates, and credible intervals, even when only a single adaptation trajectory is available (e.g., from an individual participant).
 
