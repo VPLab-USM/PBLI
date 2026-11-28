@@ -1,6 +1,6 @@
 # PBLI
 
-This repository contains MATLAB code and lightweight synthetic data for illustrating the Particle-Based Likelihood Inference (PBLI) framework for the SimpleDIVA model. The synthetic simulations follow the pitch-shift adaptation paradigm described by Abur et al. (2021).
+This repository contains MATLAB code and lightweight synthetic data for illustrating the Particle-Based Likelihood Inference (PBLI) framework for the SimpleDIVA model (Quinteros et al., 2026). The synthetic simulations follow the pitch-shift adaptation paradigm described by Abur et al. (2021).
 
 The original SimpleDIVA implementation (Kearney et al., 2020) uses particle swarm optimization (PSO) to estimate its three parameters by minimizing the RMSE, with 95% confidence intervals obtained by bootstrapping participant trajectories at the group level.
 
