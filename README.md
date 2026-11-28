@@ -15,7 +15,7 @@ The code is intended to illustrate the PBLI workflow used in the synthetic valid
     <img src="figures/SimpleDIVA_dual_window.png" width="90%" alt="Dual-window formulation of SimpleDIVA">
   </a>
   <br>
-  <em>Dual-window formulation of SimpleDIVA for pitch-shift adaptation.</em>
+  <em>Dual-window formulation of SimpleDIVA.</em>
 </p>
 
 <p align="center">
