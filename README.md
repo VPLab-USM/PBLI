@@ -1,8 +1,14 @@
 # PBLI
 
-This repository contains MATLAB code and lightweight synthetic data for illustrating the Particle-Based Likelihood Inference (PBLI) framework for the SimpleDIVA model.
+This repository contains MATLAB code and lightweight synthetic data illustrating the Particle-Based Likelihood Inference (PBLI) framework for the SimpleDIVA model.
 
-The code is intentionally simple. It is not meant to be a full MATLAB toolbox, but rather a clear example of how the PBLI workflow was implemented for the synthetic validation experiments.
+The original SimpleDIVA implementation uses particle swarm optimization (PSO) to estimate its three parameters by minimizing the RMSE, with 95% confidence intervals obtained by bootstrapping participant trajectories at the group level.
+
+PBLI provides posterior parameter distributions, maximum a posteriori (MAP) estimates, and credible intervals, even when only a single adaptation trajectory is available (e.g., from an individual participant).
+
+The framework allows inference from early- or late-window responses, either separately or jointly. The associated study evaluates late-only and joint early–late inference, showing improved parameter inference when both windows are used.
+
+The code is intended to illustrate the PBLI workflow used in the synthetic validation experiments rather than serve as a full MATLAB toolbox.
 
 ## Files
 
@@ -103,5 +109,5 @@ The simulations are synthetic twin experiments: the data are generated from the 
 
 If you use this code or data in your research, please cite the associated paper:
 
-Nicolás F. Quinteros, Jesús A. Parra, Luis A. Severino, Juan P. Cortés, Gabriel A. Alzamendi, Frank H. Guenther, Matías Zañartu; Quantifying parameter uncertainty in a three-parameter model of speech and voice adaptation using early- and late-window pitch-shift responses. J. Acoust. Soc. Am. 1 October 2026; 160 (4): 2769–2781. [https://doi.org/10.1121/10.0046803](https://doi.org/10.1121/10.0046803)
+Quinteros, N. F., Parra, J. A., Severino, L. A., Cortés, J. P., Alzamendi, G. A., Guenther, F. H., & Zañartu, M. (2026). Quantifying parameter uncertainty in a three-parameter model of speech and voice adaptation using early-and late-window pitch-shift responses. The Journal of the Acoustical Society of America, 160(4), 2769-2781. [https://doi.org/10.1121/10.0046803](https://doi.org/10.1121/10.0046803)
 
