@@ -11,6 +11,14 @@ The framework allows inference from early- or late-window responses, either sepa
 The code is intended to illustrate the PBLI workflow used in the synthetic validation experiments rather than serve as a full MATLAB toolbox.
 
 <p align="center">
+  <a href="figure/SimpleDIVA_dual_window.pdf">
+    <img src="figure/SimpleDIVA_dual_window.png" width="90%" alt="Dual-window formulation of SimpleDIVA">
+  </a>
+  <br>
+  <em>Dual-window formulation of SimpleDIVA for pitch-shift adaptation.</em>
+</p>
+
+<p align="center">
   <a href="figure/PBLI_workflow.pdf">
     <img src="figure/PBLI_workflow.png" width="90%" alt="PBLI framework">
   </a>
