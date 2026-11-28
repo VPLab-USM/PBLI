@@ -10,7 +10,13 @@ The framework allows inference from early- or late-window responses, either sepa
 
 The code is intended to illustrate the PBLI workflow used in the synthetic validation experiments rather than serve as a full MATLAB toolbox.
 
-[PBLI framework (PDF)](figure/PBLI_workflow.pdf)
+<p align="center">
+  <a href="figure/PBLI_workflow.pdf">
+    <img src="figure/PBLI_workflow.png" width="90%" alt="PBLI framework">
+  </a>
+  <br>
+  <em>Overview of the PBLI framework for SimpleDIVA.</em>
+</p>
 
 ## Files
 
