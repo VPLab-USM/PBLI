@@ -1,12 +1,13 @@
 # PBLI
 
-This repository contains MATLAB code and lightweight synthetic data illustrating the Particle-Based Likelihood Inference (PBLI) framework for the SimpleDIVA model.
+This repository contains MATLAB code and lightweight synthetic data for illustrating the Particle-Based Likelihood Inference (PBLI) framework for the SimpleDIVA model. The synthetic simulations follow the pitch-shift adaptation paradigm described by Abur et al. (2021).
 
 The original SimpleDIVA implementation (Kearney et al., 2020) uses particle swarm optimization (PSO) to estimate its three parameters by minimizing the RMSE, with 95% confidence intervals obtained by bootstrapping participant trajectories at the group level.
 
 PBLI provides posterior parameter distributions, maximum a posteriori (MAP) estimates, and credible intervals, even when only a single adaptation trajectory is available (e.g., from an individual participant).
 
-The framework allows inference from early- or late-window responses, either separately or jointly. The associated study evaluates late-only and joint early–late inference, showing improved parameter inference when both windows are used.
+The framework allows inference from early- or late-window responses, either separately or jointly. The accompanying study compares late-only and joint early–late inference, showing improved estimation of the feedforward learning rate when both windows are used.
+
 
 The code is intended to illustrate the PBLI workflow used in the synthetic validation experiments rather than serve as a full MATLAB toolbox.
 
@@ -126,4 +127,10 @@ The simulations are synthetic twin experiments: the data are generated from the 
 If you use this code/data in your research, please cite the associated paper:
 
 Quinteros, N. F., Parra, J. A., Severino, L. A., Cortés, J. P., Alzamendi, G. A., Guenther, F. H., & Zañartu, M. (2026). Quantifying parameter uncertainty in a three-parameter model of speech and voice adaptation using early-and late-window pitch-shift responses. The Journal of the Acoustical Society of America, 160(4), 2769-2781. [https://doi.org/10.1121/10.0046803](https://doi.org/10.1121/10.0046803)
+
+## References
+
+- Abur, D., Subaciute, A., Kapsner-Smith, M., Segina, R. K., Tracy, L. F., Noordzij, J. P., & Stepp, C. E. (2021). Impaired auditory discrimination and auditory-motor integration in hyperfunctional voice disorders. Scientific reports, 11(1), 13123.
+
+- Kearney, E., Nieto-Castañón, A., Weerathunge, H. R., Falsini, R., Daliri, A., Abur, D., ... & Guenther, F. H. (2020). A simple 3-parameter model for examining adaptation in speech and voice production. Frontiers in psychology, 10, 2995.
 
