@@ -13,7 +13,7 @@ The code is intended to illustrate the PBLI workflow used in the synthetic valid
 
 <p align="center">
   <a href="figures/SimpleDIVA_dual_window.pdf">
-    <img src="figures/SimpleDIVA_dual_window.png" width="80%" alt="Dual-window formulation of SimpleDIVA">
+    <img src="figures/SimpleDIVA_dual_window.png" width="90%" alt="Dual-window formulation of SimpleDIVA">
   </a>
   <br>
   <em>Dual-window formulation of SimpleDIVA.</em>
@@ -21,7 +21,7 @@ The code is intended to illustrate the PBLI workflow used in the synthetic valid
 
 <p align="center">
   <a href="figures/PBLI_workflow.pdf">
-    <img src="figures/PBLI_workflow.png" width="80%" alt="PBLI framework">
+    <img src="figures/PBLI_workflow.png" width="90%" alt="PBLI framework">
   </a>
   <br>
   <em>Overview of the PBLI framework for SimpleDIVA.</em>
