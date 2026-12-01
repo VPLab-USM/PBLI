@@ -4,10 +4,9 @@ This repository contains MATLAB code and lightweight synthetic data for illustra
 
 The original SimpleDIVA implementation (Kearney et al., 2020) uses particle swarm optimization (PSO) to estimate its three parameters by minimizing the RMSE, with 95% confidence intervals obtained by bootstrapping participant trajectories at the group level.
 
-PBLI provides posterior parameter distributions, maximum a posteriori (MAP) estimates, and credible intervals, even when only a single adaptation trajectory is available (e.g., from an individual participant).
+PBLI provides posterior parameter distributions, maximum a posteriori (MAP) estimates, and 95% credible intervals, when only a single adaptation trajectory is available (e.g., from an individual participant).
 
-The framework allows inference from early- or late-window responses, either separately or jointly. The accompanying study compares late-only and joint early–late inference, showing improved estimation of the feedforward learning rate when both windows are used.
-
+The framework allows inference from early- or late-window responses, either separately or jointly. The accompanying study compares late-only and joint early–late inference, showing improved estimation of the learning rate of the feedforward command when both windows are used.
 
 The code is intended to illustrate the PBLI workflow used in the synthetic validation experiments rather than serve as a full MATLAB toolbox.
 
