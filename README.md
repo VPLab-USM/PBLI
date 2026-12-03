@@ -1,4 +1,6 @@
-# PBLI
+# PBLI (Particle-Based Likelihood Inference)
+
+[![DOI](https://img.shields.io/badge/DOI-10.1121%2F10.0046803-blue)](https://doi.org/10.1121/10.0046803)
 
 This repository contains MATLAB code and lightweight synthetic data for illustrating the Particle-Based Likelihood Inference (PBLI) framework for the SimpleDIVA model (Quinteros et al., 2026). The synthetic simulations follow the pitch-shift adaptation paradigm described by Abur et al. (2021).
 
